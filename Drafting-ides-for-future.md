@@ -5,3 +5,5 @@ Here's a list of discussions on possible enhancements
 * Grouping licenses
 
 * Binary analyzer
+
+* Filter / curate scan report - relates to "Flict in CI"
