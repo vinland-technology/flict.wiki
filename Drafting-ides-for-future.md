@@ -2,7 +2,7 @@ Here's a list of discussions on possible enhancements
 
 * Flict in CI
 
-* Grouping licenses
+* [Grouping licenses](license_group)
 
 * Binary analyzer
 
