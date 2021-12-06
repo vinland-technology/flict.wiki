@@ -1,17 +1,22 @@
 # License groups
 
 The current solution, in flict, to check compatiblity between two
-licenses is done using the license compatiblity matrix from OSADL.
+licenses is done using the license compatiblity matrix from
+[OSADL](https://www.osadl.org/).
 
 This matrix does not cover all licenses as supported and identified by
-Scancode. Adding ~700 permissive licenses to a matrix would be quite a
-job so a discussion has been iniiated with Till Jaeger and Philippe
-Ombredanne to look in to using Scancode license database' category,
-such as *Permissive*, and treat the licenses in that Category as *one*
-and add compatiblity information for that group. This would make it
-possible to add a rule stating that for example `GPL-2.0-only` is
-compatible with `Permissive` and we would all of a sudden gain support
-for ~700 licenses.
+Scancode and listed in [ScanCode
+LicenseDB](https://scancode-licensedb.aboutcode.org/). Adding ~700
+permissive licenses to a matrix would be quite a job so a discussion
+has been iniiated with [Till Jaeger](https://github.com/LeChasseur)
+and [Philippe Ombredanne](https://github.com/pombredanne/) to look in
+to using Scancode license database' category, such as
+*[Permissive](https://scancode-licensedb.aboutcode.org/?search=Permissive)*,
+and treat the licenses in that Category as *one* and add compatiblity
+information for that group. This would make it possible to add a rule
+stating that for example `GPL-2.0-only` is compatible with
+`Permissive` and we would all of a sudden gain support for ~700
+licenses.
 
 ## Problem
 
