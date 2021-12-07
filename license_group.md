@@ -8,7 +8,7 @@ This matrix does not cover all licenses as supported and identified by
 Scancode and listed in [ScanCode
 LicenseDB](https://scancode-licensedb.aboutcode.org/). Adding ~700
 permissive licenses to a matrix would be quite a job so a discussion
-has been iniiated with [Till Jaeger](https://github.com/LeChasseur)
+has been iniated with [Till Jaeger](https://github.com/LeChasseur)
 and [Philippe Ombredanne](https://github.com/pombredanne/) to look in
 to using Scancode license database' category, such as
 *[Permissive](https://scancode-licensedb.aboutcode.org/?search=Permissive)*,
@@ -20,7 +20,7 @@ licenses.
 
 ## Problem
 
-However the Permissive vartegory contains `Apache-2.0` which is not
+However the Permissive category contains `Apache-2.0` which is not
 compatible (in either way) with GPL-2.0 family of licenses.
 
 ## Solution
