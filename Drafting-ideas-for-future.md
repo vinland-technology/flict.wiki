@@ -6,4 +6,4 @@ Here's a list of discussions on possible enhancements
 
 * Binary analyzer
 
-* Filter / curate scan report - relates to "Flict in CI"
+* [Filter / curate scan report](Scan-curator) - relates to "Flict in CI"
