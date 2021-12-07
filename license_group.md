@@ -8,9 +8,9 @@ This matrix does not cover all licenses as supported and identified by
 Scancode and listed in [ScanCode
 LicenseDB](https://scancode-licensedb.aboutcode.org/). Adding ~700
 permissive licenses to a matrix would be quite a job so a discussion
-has been iniated with [Till Jaeger](https://github.com/LeChasseur)
-and [Philippe Ombredanne](https://github.com/pombredanne/) to look in
-to using Scancode license database' category, such as
+has been iniated with [Till Jaeger](https://github.com/LeChasseur) and
+[Philippe Ombredanne](https://github.com/pombredanne/) to look at
+using Scancode license database' category, such as
 *[Permissive](https://scancode-licensedb.aboutcode.org/?search=Permissive)*,
 and treat the licenses in that Category as *one* and add compatiblity
 information for that group. This would make it possible to add a rule
