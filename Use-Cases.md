@@ -1,4 +1,9 @@
 
-* **check compatibility for a package** - Check if the licenses of a project/package and the licenses of its dependencies are compatible with each other, and suggest licenses for outbound 
+* **check compatibility for a package** - check if the licenses of a project/package and the licenses of its dependencies are compatible with each other, and suggest licenses for outbound
 
- 
+* **check compatibility between licenses** - check if licenses are compatible with each other
+
+* **simplify license expression** - simplify license expressions such as `MIT AND MIT` to `MIT`
+
+* **apply policy to checked package** - given a checked package, and reported outbound licenses, a policy should be applied to the outbound to see if a package can be used given the policy and compatibility
+
