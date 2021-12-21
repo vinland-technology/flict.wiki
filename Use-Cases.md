@@ -1,5 +1,10 @@
+# Definitions
 
-* **check compatibility for a package** - check if the licenses of a project/package and the licenses of its dependencies are compatible with each other, and suggest licenses for outbound
+* **package** - a package consists of **name**, **version**, **license** and a list or tree of dependencies (themselves packages)
+
+# Use Cases
+
+* **check compatibility for a package** - check if the licenses of a package and the licenses of its dependencies are compatible with each other, and suggest licenses for outbound
 
 * **check compatibility between licenses** - check if licenses are compatible with each other
 
