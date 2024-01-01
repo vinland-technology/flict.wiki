@@ -39,13 +39,20 @@ Each package license is checked for compatibility against all the licenses of th
 * name - license name (e.g. GPLv3)
 * license_aliased - normalized license (e.g. "GPL-3.0-only")
 * check - "inbounds_outbound" containing:
-** outbound - outbound license information. One of the licenses in the combined work 
-*** type - either "license" or "operator"
-*** name - name of the outbound license to check the packages license against
-** outbound_aliased - normalized outbound license
-** allowed - whether or not the license is allowed as per license policy 
-** problems - problems encountered while checking compatibility (e.g. unknown license)
-** compatibility - "No", "Yes", "Unknown" - the status of the compatibility check
+
+    * outbound - outbound license information. One of the licenses in the combined work 
+
+        * type - either "license" or "operator"
+
+        * name - name of the outbound license to check the packages license against
+
+     * outbound_aliased - normalized outbound license
+
+     * allowed - whether or not the license is allowed as per license policy 
+
+     * problems - problems encountered while checking compatibility (e.g. unknown license)
+
+     * compatibility - "No", "Yes", "Unknown" - the status of the compatibility check
 
 ## 
 
