@@ -1,8 +1,11 @@
 # Applicability
 
-A report is returned from a call to `verify`:
-* flict project file
-* SBoM (SPDX 2.3)
+A [Package Report](#package_report) is returned from a call to `verify`:
+* flict project file (e.g. `flict verify --flict example-data/europe-small.json`) 
+* SBoM / SPDX 2.3 (e.g. `flict verify --sbom-dir example-data/ --sbom example-data/freetype-2.9.spdx.json`)
+
+A [Compatibility Report](#compat_report) is returned from a call to `verify`:
+* outbound license against an inbound license (e.g. `flict verify -il MIT or X11 -ol BSD-3-Clause`)
 
 # Definition
 
@@ -10,8 +13,8 @@ A report is returned from a call to `verify`:
 
 **normalized license** - the normalized form, e.g. `GPL-2.0-only`, for a license, e.g. `GPLv2`
 
-# Content
-
+# <a name="package_report">Package report</a> 
+ 
 ## meta
 
 ## all_licenses
@@ -24,16 +27,14 @@ package
 * description 
 * license of the package
 * licenses - list of all the licenses (not expressions) in the combined work
-* compatibility - see separate section below
+* compatibility - Each package license is checked for compatibility against all the licenses of the combined work. See [Compatibility Report](#compat_report)
 * dependencies - a list of packages
 * outbound_licenses - a list of compatible outbound licenses 
 * outbound_licenses_aliased - normalized names of the above
 * outbound_license - the preferred compatible outbound licenses 
 * outbound_license_aliased - normalized name of the above
 
-# compatibility
-
-Each package license is checked for compatibility against all the licenses of the combined work. 
+# <a name="compat_report">Compatibility report</a> 
 
 * type - either "license" or "operator"
 * name - license name (e.g. GPLv3)
