@@ -37,6 +37,7 @@ package
 # <a name="compat_report">Compatibility report</a> 
 
 * type - either "license" or "operator"
+* operands - list of [Compatibility Report](#compat_report). Only present if type is "operator". 
 * name - license name (e.g. GPLv3)
 * license_aliased - normalized license (e.g. "GPL-3.0-only")
 * check - "inbounds_outbound" containing:
@@ -53,9 +54,7 @@ package
 
      * problems - problems encountered while checking compatibility (e.g. unknown license)
 
-     * compatibility - "No", "Yes", "Unknown" - the status of the compatibility check
-
-## 
+     * compatibility - "No", "Yes", "Unknown" - the status of the compatibility check. If type is "operator", this value contains the value summarized from the operands (which themselves may be [Compatibility Report](#compat_report). So this value is the only value you need to check.
 
 
 
